@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Hodan Ibrahim • MERN Stack Developer</title>
+
+  <!-- Fonts / Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="nav">
+    <div class="left">
+      <a href="#top" class="logo">Hodan Ibrahim</a>
+    </div>
+    <div class="right">
+      <a href="#skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
+      <a href="#testimony"><i class="fa-regular fa-comment-dots"></i><span>Testimony</span></a>
+      <a href="#contact"><i class="fa-regular fa-envelope"></i><span>Contact</span></a>
+      <a href="https://github.com/Hodan-dev" target="_blank" rel="noreferrer">
+        <i class="fa-brands fa-github"></i><span>GitHub</span>
+      </a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noreferrer">
+        <i class="fa-brands fa-linkedin"></i><span>LinkedIn</span>
+      </a>
+      <a href="mailto:mareibra92@gmail.com">
+        <i class="fa-solid fa-paper-plane"></i><span>Email</span>
+      </a>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="text">
+        <h1>Hi, I'm Hodan <span aria-hidden="true">👋</span></h1>
+        <p>
+          I’m an aspiring <strong>MERN Stack Developer</strong> passionate about building modern and
+          user-friendly web applications. I’ve completed JavaScript and I’m currently creating projects
+          with <strong>HTML &amp; CSS</strong> to strengthen my frontend skills while leveling up across
+          the full stack. I love solving problems, learning new tools, and crafting experiences that not
+          only work well but also look great.
+        </p>
+
+        <div class="actions">
+          <a class="btn" href="#skills"><i class="fa-solid fa-code"></i><span>Skills</span></a>
+          <a class="btn" href="#testimony"><i class="fa-solid fa-pen"></i><span>Testimony</span></a>
+          <a class="btn" href="#contact"><i class="fa-solid fa-envelope"></i><span>Contact</span></a>
+        </div>
+      </div>
+
+      <div class="headshot">
+        
+        <picture>
+          <source srcset="WhatsApp-Image-2025-08-28-at-20.32.40_dcbe9823.webp" type="image/webp">
+          <img src="WhatsApp-Image-2025-08-28-at-20.32.40_dcbe9823.webp" alt="Portrait of Hodan" />
+        </picture>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills container">
+      <h2>Skills</h2>
+      <p class="lead">Clean code, simple UX, and performance. Always learning and shipping.</p>
+
+      <ul class="skill-grid" role="list">
+        <li class="skill-card">
+          <img src="download.webp" alt="HTML logo"><span>HTML</span>
+        </li>
+        <li class="skill-card">
+          <img src="css.webp" alt="CSS logo"><span>CSS</span>
+        </li>
+        <li class="skill-card">
+          <img src="js.webp" alt="JavaScript logo"><span>JavaScript</span>
+        </li>
+        <li class="skill-card">
+          <img src="react.webp" alt="React logo"><span>React</span>
+        </li>
+        <li class="skill-card">
+          <img src="tailwind.webp" alt="Tailwind CSS logo"><span>Tailwind CSS</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Testimony -->
+    <section id="testimony" class="testimony container">
+      <h2>Testimony</h2>
+
+      <div class="testimony-wrap">
+        <figure class="testimonial-author">
+          <img src="me2.webp" >
+          <figcaption>
+            <strong>Mare Ibra</strong>
+            <span>Lorem ipsum dolor sit.</span>
+          </figcaption>
+        </figure>
+
+        <blockquote class="testimonial-quote">
+          <p>
+            "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aspernatur vero iusto amet quas
+            fugiat possimus, quia quis repellat accusamus omnis quo iste, consectetur nobis alias harum.
+            Possimus voluptatem facilis cum repellendus ipsum? Quae alias, odio tenetur nulla beatae
+            itaque atque explicabo, accusamus libero facere quibusdam assumenda ipsum omnis earum quam.
+            Itaque quasi a expedita quaerat tenetur error quis, nulla sint temporibus sapiente
+            exercitationem laudantium, reprehenderit, ad iusto nihil deserunt illum at rerum deleniti illo."
+          </p>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact container">
+      <div class="contact-wrap">
+        <div class="contact-copy">
+          <h2>Contact</h2>
+          <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Est iusto dolores, delectus
+            temporibus voluptates ducimus nemo, deleniti laboriosam quaerat sint assumenda amet ipsam
+            iure dolore nobis. Provident dolore inventore excepturi vel voluptatibus quam rem unde modi
+            ducimus odio velit eaque ea, blanditiis, ipsa dignissimos omnis debitis consectetur!
+          </p>
+        </div>
+
+        <form class="contact-form" action="#" method="post" novalidate>
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="7" placeholder="Say hello…" required></textarea>
+
+          <button type="submit" class="btn-primary">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container small">© <span id="year"></span> Hodan Ibrahim — MERN Stack Developer</div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
